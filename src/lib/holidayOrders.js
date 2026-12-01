@@ -14,6 +14,12 @@ export const pickups = [
   { id: '2027-01-01', label: '1er janvier · 9 h–12 h', group: 'NEWYEAR' },
   { id: '2027-01-02', label: '2 janvier · 9 h–12 h', group: 'NEWYEAR' },
 ];
+export function availableHolidayPickups(config, now = Date.now()) {
+  return pickups.filter(pickup => {
+    const deadline = Date.parse(config[`HOLIDAY_DEADLINE_${pickup.group}`]);
+    return Number.isFinite(deadline) && now < deadline;
+  });
+}
 export function validateOrder(input, config, now = Date.now()) {
   if (!scheduledFlag(config.HOLIDAY_ORDERS_OPEN,config.HOLIDAY_LAUNCH_AT,now)) throw new Error('Les commandes ne sont pas encore ouvertes.');
   const pickup = pickups.find(p => p.id === input.pickup);

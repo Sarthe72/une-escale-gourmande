@@ -34,7 +34,8 @@ const schema = {
   <!-- HERO -->
   <section class="holiday-home-hero relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
     <ChristmasPageDecor page="home" />
-    <img
+    <img fetchpriority="high" width="1440" height="1920"
+      srcset="/images/terrasse-accueil-mobile.webp 720w, /images/terrasse-petit-dejeuner-escale-gourmande-eyzerac.webp 1440w" sizes="100vw"
       data-parallax
       src="/images/terrasse-petit-dejeuner-escale-gourmande-eyzerac.webp"
       alt="Terrasse Une Escale Gourmande, Périgord Vert — chambre d'hôte et traiteur Eyzerac"
@@ -76,7 +77,7 @@ const schema = {
     <div class="relative z-10 max-w-6xl mx-auto px-4">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-0">
         <a href="/chambre" class="group relative overflow-hidden" style="aspect-ratio:4/5">
-          <img src="/images/chambre-hotes-eyzerac-suite-lit-ete.webp" alt="Chambre d'hôte Périgord Vert — suite indépendante à Eyzerac" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <img loading="lazy" decoding="async" width="1920" height="1440" src="/images/chambre-hotes-eyzerac-suite-lit-ete.webp" alt="Chambre d'hôte Périgord Vert — suite indépendante à Eyzerac" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
           <div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
           <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
             <h3 class="font-serif text-2xl mb-2">Chambre d'hôte</h3>
@@ -86,7 +87,7 @@ const schema = {
           </div>
         </a>
         <a href="/traiteur" class="group relative overflow-hidden" style="aspect-ratio:4/5">
-          <img src="/images/traiteur-chef-domicile-dordogne-assiettes.webp" alt="Traiteur gastronomique Dordogne — chef à domicile Benjamin Jardin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <img loading="lazy" decoding="async" width="1440" height="1920" src="/images/traiteur-chef-domicile-dordogne-assiettes.webp" alt="Traiteur gastronomique Dordogne — chef à domicile Benjamin Jardin" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
           <div class="absolute inset-0 bg-black/45 group-hover:bg-black/55 transition-colors"></div>
           <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
             <h3 class="font-serif text-2xl mb-2">Traiteur & Chef à domicile</h3>
@@ -95,7 +96,7 @@ const schema = {
           </div>
         </a>
         <a href="/menu-truffe" class="group relative overflow-hidden" style="aspect-ratio:4/5">
-          <img src="/images/truffe-noire-melanosporum-fraiche-perigord.webp" alt="Menu truffe noire melanosporum Périgord — Eyzerac Dordogne" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <img loading="lazy" decoding="async" width="1440" height="1920" src="/images/truffe-noire-melanosporum-fraiche-perigord.webp" alt="Menu truffe noire melanosporum Périgord — Eyzerac Dordogne" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
           <div class="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors"></div>
           <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
             <h3 class="font-serif text-2xl mb-2">Menu Truffe</h3>
@@ -112,10 +113,10 @@ const schema = {
     <div class="relative z-10 max-w-6xl mx-auto">
     <h2 class="font-serif text-3xl text-center mb-12">Une cuisine gourmande et engagée</h2>
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
-      <img src="/images/dessert-myrtille-traiteur-gastronomique-perigord.webp" alt="Dessert myrtille — traiteur gastronomique Périgord" class="w-full aspect-square object-cover" />
-      <img src="/images/entree-gastronomique-traiteur-chef-domicile-dordogne.webp" alt="Entrée gastronomique — chef à domicile Dordogne" class="w-full aspect-square object-cover" />
-      <img src="/images/dessert-tarte-fruits-traiteur-dordogne.webp" alt="Tarte aux fruits de saison — traiteur Dordogne Benjamin Jardin" class="w-full aspect-square object-cover" />
-      <img src="/images/amuse-bouches-traiteur-mariage-dordogne.webp" alt="Amuse-bouches traiteur mariage Dordogne" class="w-full aspect-square object-cover" />
+      <img loading="lazy" decoding="async" width="1920" height="1440" src="/images/dessert-myrtille-traiteur-gastronomique-perigord.webp" alt="Dessert myrtille — traiteur gastronomique Périgord" class="w-full aspect-square object-cover" />
+      <img loading="lazy" decoding="async" width="1440" height="1920" src="/images/entree-gastronomique-traiteur-chef-domicile-dordogne.webp" alt="Entrée gastronomique — chef à domicile Dordogne" class="w-full aspect-square object-cover" />
+      <img loading="lazy" decoding="async" width="1920" height="1440" src="/images/dessert-tarte-fruits-traiteur-dordogne.webp" alt="Tarte aux fruits de saison — traiteur Dordogne Benjamin Jardin" class="w-full aspect-square object-cover" />
+      <img loading="lazy" decoding="async" width="1920" height="1440" src="/images/amuse-bouches-traiteur-mariage-dordogne.webp" alt="Amuse-bouches traiteur mariage Dordogne" class="w-full aspect-square object-cover" />
     </div>
     </div>
   </section>
@@ -127,13 +128,13 @@ const schema = {
       <div class="flex flex-col sm:flex-row items-stretch justify-center gap-6">
         <a href="https://www.ici.fr/emissions/l-art-de-vivre-en-perigord/a-eyzerac-une-table-d-hotes-celebre-la-truffe-avec-creativite-et-passion-4440710" target="_blank" rel="noopener"
           class="flex flex-col items-center gap-4 bg-white px-8 py-6 shadow-sm hover:shadow-md transition-shadow w-full sm:w-64">
-          <img src="/images/logo-ici.webp" alt="ICI - Radio France" class="h-10 w-32 object-contain" />
+          <img loading="lazy" decoding="async" width="930" height="620" src="/images/logo-ici.webp" alt="ICI - Radio France" class="h-10 w-32 object-contain" />
           <span class="text-stone-600 text-sm">L'Art de Vivre en Périgord</span>
           <span class="text-xs text-[#2d6a4f] font-medium mt-auto">Écouter →</span>
         </a>
         <a href="https://www.france.tv/france-3/nouvelle-aquitaine/le-gout-des-rencontres-nouvelle-aquitaine/7490948-etonnant-dessert-au-chocolat-en-dordogne.html" target="_blank" rel="noopener"
           class="flex flex-col items-center gap-4 bg-white px-8 py-6 shadow-sm hover:shadow-md transition-shadow w-full sm:w-64">
-          <img src="/images/logo-francetv.webp" alt="France TV" class="h-10 w-32 object-contain" />
+          <img loading="lazy" decoding="async" width="539" height="93" src="/images/logo-francetv.webp" alt="France TV" class="h-10 w-32 object-contain" />
           <span class="text-stone-600 text-sm">Le Goût des Rencontres</span>
           <span class="text-xs text-[#2d6a4f] font-medium mt-auto">Voir le reportage →</span>
         </a>
@@ -215,7 +216,7 @@ const schema = {
   <ChristmasPageDecor placement="interlude" page="home" motif="candles" />
   <!-- CTA -->
   <section class="relative overflow-hidden py-24 text-center px-4">
-    <img src="/images/terrasse-petit-dejeuner-escale-gourmande-eyzerac.webp" class="absolute inset-0 w-full h-full object-cover" alt="" aria-hidden="true" />
+    <img loading="lazy" decoding="async" width="1440" height="1920" src="/images/terrasse-petit-dejeuner-escale-gourmande-eyzerac.webp" class="absolute inset-0 w-full h-full object-cover" alt="" aria-hidden="true" />
     <div class="absolute inset-0 bg-black/60"></div>
     <div class="relative z-10 max-w-2xl mx-auto">
       <p class="text-[#52b788] text-sm uppercase tracking-widest mb-4">Contact</p>
